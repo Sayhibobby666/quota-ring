@@ -1,0 +1,29 @@
+QuotaRing 1.0.0   |   Windows 10 / 11 · 中文界面
+
+想直接用
+1. 将整个压缩包解压到普通文件夹，打开并登录 Windows 桌面版 Codex。
+2. 双击 QuotaRing.exe。右下角会出现一个圆环。圆环里的数字是本周还剩多少额度。
+3. 单击圆环看重置时间和本机 Token。按住圆环拖动，右键可设置开机自启或退出。
+
+想让 Codex 帮忙安装并创建桌面图标
+把下面这句话粘贴给 Windows 版 Codex
+请按 https://github.com/Sayhibobby666/quota-ring/blob/main/INSTALL.md 帮我安装 QuotaRing，核对下载文件后创建桌面快捷方式，启动并验证。不要开机自启。
+
+以上两种方式任选一种。若已打开便携版，先退出再安装，避免出现两个小窗。
+
+没有数字怎么办
+横线表示暂无有效数据。请确认 Codex 已登录，正常使用一次，再点详情页右上角的刷新图标。
+部分账号没有 5 小时额度。程序不会估算。请勿发送密码、密钥、会话记录或登录文件。
+
+如何卸载
+便携版请先在右键菜单中关闭开机自启，再退出小窗，删除自己下载或解压的文件。
+安装版可对 Codex 说「请按 QuotaRing 的 INSTALL.md 卸载脚本版，只移除这个小工具，保留 Codex 和聊天记录。」
+使用脚本卸载会保留窗口位置。无需管理员权限。遇到系统拦截请先停止，核实来源和版本。
+
+Quick start
+Sign in to the Windows Codex desktop app, extract the ZIP, and double-click QuotaRing.exe.
+Click the ring for details. Right-click and select 退出小窗 to exit.
+The UI is in Chinese. See the English guide at https://github.com/Sayhibobby666/quota-ring/blob/main/README.en.md
+
+独立第三方项目，与 OpenAI 无隶属关系。程序未进行代码签名。
+项目与支持 https://github.com/Sayhibobby666/quota-ring
